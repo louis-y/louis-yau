@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Louis A. Yau</title>
+  <meta
+    name="description"
+    content="Louis A. Yau is a Hong Kong-born Canadian designer working across branding, motion, and interactive design. Currently working freelance and available worldwide."
+  />
+  <link rel="preconnect" href="https://assets.loupandthesky.com" crossorigin />
+  <link rel="icon" href="/assets/favicon.ico" />
+  <link rel="icon" href="/assets/favicon-96x96.png" type="image/png" sizes="96x96" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+
+  <style>
+    @font-face {
+      font-family: Adelphe Germinal;
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+      src: url(https://fonts.loupandthesky.com/BBB/Adelphe-GerminalRegular.woff2) format('woff2');
+    }
+
+    @font-face {
+      font-family: Adelphe Germinal;
+      font-weight: 600;
+      font-style: normal;
+      font-display: swap;
+      src: url(https://fonts.loupandthesky.com/BBB/Adelphe-GerminalSemiBold.woff2) format('woff2');
+    }
+
+    @font-face {
+      font-family: Adelphe Germinal;
+      font-weight: 400;
+      font-style: italic;
+      font-display: swap;
+      src: url(https://fonts.loupandthesky.com/BBB/Adelphe-GerminalItalic.woff2) format('woff2');
+    }
+
+    @font-face {
+      font-family: Amiamie;
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+      src: url(https://fonts.loupandthesky.com/BBB/Amiamie-Regular.woff2) format('woff2');;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #fcfcf8; color: #191919; font-family: "Adelphe Germinal", serif; font-weight: 400; font-synthesis: none; -moz-osx-font-smoothing: grayscale; -webkit-font-smoothing: antialiased; -webkit-text-size-adjust: none }
+    main { min-height: 100vh; min-height: 100svh; padding: 14px 22px; display: flex; flex-direction: column; align-items: flex-start; gap: 0; }
+    .message, .portfolio { margin: 0; font-size: clamp(18px,0.72vw,22px); line-height: 1.3; }
+    .message em, .portfolio em { font-style: italic; }
+    .message { max-width: 550px; }
+    .portfolio { margin-top: 30px; }
+    .portfolio a:hover { text-decoration: none; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+    .portfolio-link { text-decoration: underline; text-underline-offset: 2.5px;}
+    .contact-block { margin-top: auto; padding-top: 60px; }
+    .contact { display: inline-block; font-size: clamp(18px,0.72vw,22px); line-height: 1.3; overflow-wrap: anywhere; }
+    a { color: inherit; text-decoration: none; }
+    a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    .social-links { display: flex; flex-wrap: wrap; column-gap: 0; margin-top: 3px; color: #aaa; font-size: clamp(18px,0.72vw,22px); line-height: 1.2; }
+    .social-links a:not(:last-child)::after { content: ',\00a0'; }
+    .text-burst-hidden { opacity: 0; }
+    .text-burst-letter { pointer-events: auto; }
+    .text-burst-layer { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 125; }
+    .text-burst-glyph {
+      position: absolute;
+      overflow: visible;
+      transform-origin: 50% 50%;
+      will-change: transform;
+    }
+        @media (prefers-reduced-motion: reduce) { .text-burst-layer { display: none; } }
+    .stickers {
+      position: fixed;
+      z-index: 99;
+      border: 0;
+      padding: 0;
+      background: transparent;
+      cursor: default;
+    }
+
+    .stickers:focus-visible {
+      outline: 1px dashed currentColor;
+      outline-offset: -1.8px;
+    }
+
+    .stickers-layer {
+      position: fixed;
+      left: 0;
+      bottom: 0;
+      z-index: 116;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .stickers-tag {
+      position: absolute;
+      left: 0;
+      top: 0;
+      pointer-events: none;
+      background-repeat: no-repeat;
+    }
+
+    .stickers-reset {
+      position: fixed;
+      z-index: 10001;
+      padding: 0 8px;
+      border: 0;
+      border-radius: 999px;
+      background: var(--color-accent);
+      color: #fcfcf8;
+      font: 10px Amiamie,sans-serif;
+      line-height: 20px;
+      text-transform: uppercase;
+      text-align: center;
+      cursor: pointer;
+    }
+    [hidden] { display: none !important; }
+    main { position: relative; z-index: 1; pointer-events: none; }
+    main > * { pointer-events: auto; }
+    .stickers { z-index: 0; -webkit-tap-highlight-color: transparent; }
+    .stickers-layer { z-index: 2; }
+    .stickers-reset { right: max(20px, env(safe-area-inset-right)); top: max(20px, env(safe-area-inset-top)); background: linear-gradient(110deg, #0638FF, #3D52DC); }
+    @media (max-width: 680px) {
+      main { padding: 20px; }
+      .message, .portfolio { max-width: 100%; font-size: 20px; }
+      .portfolio { margin-top: 32px; }
+      .contact, .social-links { font-size: 20px; }
+    }
+  </style>
+</head>
+
+<body>
+  <main aria-label="Louis A. Yau landing page">
+    <p class="message"><em>Louis A. Yau</em> is a Hong-Kong born Canadian designer working across branding, motion, and interactive design. Currently working freelance and available worldwide.</p>
+    <p class="portfolio">Full portfolio available at <a class="portfolio-link" href="https://loupandthesky.com/">Loup and the Sky.</a></p>
+    <footer class="contact-block">
+    <a class="contact" href="mailto:info@loupandthesky.com">info@loupandthesky.com</a>
+    <nav class="social-links" aria-label="Social links">
+      <a href="https://www.instagram.com/loupandthesky" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://www.linkedin.com/in/louisanyau" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </nav>
+    </footer>
+  </main>
+  <script>
+function initTextBurst(main) {
+  const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const pointer = window.matchMedia("(hover: hover) and (pointer: fine)");
+  const active = new Map();
+  let lastLaunch = -Infinity;
+  let nextGlyph = 0;
+  const svgNamespace = 'http://www.w3.org/2000/svg';
+  const palette = ["#285BFF", "#81ADFF", "#FFD440", "#FF984F", "#F37EB6"];
+  const layer = document.createElement("div");
+  layer.className = "text-burst-layer";
+  layer.setAttribute("aria-hidden", "true");
+  document.body.appendChild(layer);
+
+  function clearBursts() {
+    for (const burst of [...active.values()]) burst.restore();
+    lastLaunch = -Infinity;
+  }
+
+  function prepareText() {
+    clearBursts();
+    main.querySelectorAll(".text-burst-letter").forEach(letter => {
+      letter.replaceWith(document.createTextNode(letter.textContent));
+    });
+    main.normalize();
+    if (motion.matches || !pointer.matches) return;
+    const segmenter = typeof Intl.Segmenter === "function"
+      ? new Intl.Segmenter(undefined, { granularity: "grapheme" }) : null;
+    main.querySelectorAll(".message, .portfolio, .contact, .social-links").forEach(element => {
+      const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT);
+      const nodes = [];
+      while (walker.nextNode()) nodes.push(walker.currentNode);
+      nodes.forEach(node => {
+        if (node.parentElement.closest("a, [role=link]")) return;
+        const fragment = document.createDocumentFragment();
+        const letters = segmenter
+          ? Array.from(segmenter.segment(node.data), item => item.segment)
+          : Array.from(node.data);
+        letters.forEach(character => {
+          if (/\s/.test(character)) fragment.append(document.createTextNode(character));
+          else {
+            const letter = document.createElement("span");
+            letter.className = "text-burst-letter";
+            letter.textContent = character;
+            fragment.append(letter);
+          }
+        });
+        node.replaceWith(fragment);
+      });
+    });
+  }
+
+  const onPointerOver = event => {
+    if (motion.matches || !pointer.matches || event.pointerType === "touch" || event.buttons) return;
+    const letter = event.target.closest(".text-burst-letter");
+    if (!letter || letter.closest("a, [role=link]") || active.has(letter)) return;
+    const now = performance.now();
+    if (now - lastLaunch < 65) return;
+    lastLaunch = now;
+    const rect = letter.getBoundingClientRect();
+    // Paint the gradient inside SVG, rather than compositing clipped HTML text and filters.
+    const shape = document.createElementNS(svgNamespace, 'svg');
+    shape.setAttribute('class', 'text-burst-glyph');
+    shape.setAttribute('width', rect.width);
+    shape.setAttribute('height', rect.height);
+    shape.setAttribute('viewBox', `0 0 ${rect.width} ${rect.height}`);
+    const textStyle = getComputedStyle(letter);
+    const color = Math.floor(Math.random() * palette.length);
+    shape.style.cssText = `left:${rect.left}px;top:${rect.top}px;width:${rect.width}px;height:${rect.height}px`;
+    // Copy resolved longhands, not a browser-dependent serialized font shorthand.
+    for (const property of ['font-family','font-size','font-weight','font-style','font-stretch','font-kerning','font-feature-settings','font-variation-settings','letter-spacing']) {
+      shape.style.setProperty(property, textStyle.getPropertyValue(property));
+    }
+    shape.style.lineHeight = `${rect.height}px`;
+    // Measure a real HTML baseline so the SVG returns to the letter's original position.
+    const probe = document.createElement('span');
+    probe.style.cssText = shape.style.cssText;
+    probe.style.position = 'absolute';
+    probe.style.visibility = 'hidden';
+    probe.style.whiteSpace = 'pre';
+    const baseline = document.createElement('span');
+    baseline.style.cssText = 'display:inline-block;width:0;height:0;vertical-align:baseline';
+    probe.append(document.createTextNode(letter.textContent), baseline);
+    layer.appendChild(probe);
+    const baselineY = baseline.getBoundingClientRect().top - probe.getBoundingClientRect().top;
+    probe.remove();
+    const defs = document.createElementNS(svgNamespace, 'defs');
+    const gradient = document.createElementNS(svgNamespace, 'linearGradient');
+    const gradientId = `text-burst-gradient-${++nextGlyph}`;
+    gradient.id = gradientId;
+    gradient.setAttribute('x2', '100%'); gradient.setAttribute('y2', '100%');
+    const colors = [palette[color], palette[(color + 1 + Math.floor(Math.random() * (palette.length - 1))) % palette.length]];
+    colors.forEach((value, index) => {
+      const stop = document.createElementNS(svgNamespace, 'stop');
+      stop.setAttribute('offset', `${index * 100}%`); stop.setAttribute('stop-color', value);
+      gradient.appendChild(stop);
+    });
+    defs.appendChild(gradient);
+    const text = document.createElementNS(svgNamespace, 'text');
+    text.textContent = letter.textContent;
+    text.setAttribute('x', '0'); text.setAttribute('y', baselineY);
+    text.setAttribute('fill', `url(#${gradientId})`);
+    shape.append(defs, text);
+    layer.appendChild(shape);
+    const blur = Math.random() < 0.4 ? 0.8 + Math.random() * 2.2 : 0;
+    const centerX = rect.left + rect.width / 2, centerY = rect.top + rect.height / 2;
+    const diagonal = Math.hypot(rect.width, rect.height);
+    const room = Math.max(0, Math.min(centerX, innerWidth - centerX, centerY, innerHeight - centerY) - 4 - blur * 3);
+    const size = Math.max(1, Math.min(1.6 + Math.random() * 1.4, room * 2 / diagonal));
+    const radius = diagonal * size / 2 + blur * 3;
+    // Fit one continuous flight up front; clamping each frame creates a flat, wiggling apex.
+    const sidewaysRoom = Math.max(0, Math.min(centerX, innerWidth - centerX) - radius - 4);
+    const sideways = (Math.random() * 2 - 1) * Math.min(70, sidewaysRoom);
+    const requestedHeight = 24 + Math.random() * 64;
+    const height = Math.min(requestedHeight, Math.max(0, centerY - radius - 4));
+    const peakAt = 0.34 + Math.random() * 0.22;
+    const driftBias = 0.7 + Math.random() * 0.7;
+    const direction = Math.random() < 0.5 ? -1 : 1;
+    const landingTurn = Math.random() < 0.7 ? 360 : 720;
+    const spinEase = 1.5 + Math.random() * 0.5;
+    const duration = (2100 + Math.random() * 1200) * Math.sqrt(Math.max(.3, height / requestedHeight));
+
+    const frames = Array.from({ length: 61 }, (_, index) => {
+      const t = index / 60;
+      const arc = t < peakAt
+        ? 1 - Math.pow(1 - t / peakAt, 2)
+        : 1 - Math.pow((t - peakAt) / (1 - peakAt), 2);
+      const drift = Math.sin(Math.PI * Math.pow(t, driftBias));
+      const rotation = landingTurn * (1 - Math.pow(1 - t, spinEase));
+      const scale = 1 + (size - 1) * arc;
+      const settle = Math.max(0, (t - 0.65) / 0.35);
+      return {
+        offset: t,
+        transform: `translate(${sideways * drift}px, ${-height * arc}px) scale(${scale}) rotate(${direction * rotation}deg)`,
+        filter: `blur(${blur * (1 - settle)}px)`
+      };
+    });
+    const animation = shape.animate(frames, { duration, easing: "linear", fill: "forwards" });
+    const restore = () => {
+      if (active.get(letter)?.animation !== animation) return;
+      letter.classList.remove("text-burst-hidden");
+      shape.remove();
+      active.delete(letter);
+      animation.cancel();
+    };
+    active.set(letter, { animation, restore });
+    // One animation owns the entire flight and cleanup, even when interrupted.
+    animation.finished.then(restore, restore);
+    letter.classList.add("text-burst-hidden");
+  };
+  main.addEventListener("pointerover", onPointerOver);
+  motion.addEventListener("change", prepareText);
+  pointer.addEventListener("change", prepareText);
+  window.addEventListener("resize", clearBursts);
+  window.addEventListener("scroll", clearBursts, { passive: true });
+  window.addEventListener("blur", clearBursts);
+  prepareText();
+  return () => {
+    clearBursts();
+    layer.remove();
+    main.removeEventListener("pointerover", onPointerOver);
+    motion.removeEventListener("change", prepareText);
+    pointer.removeEventListener("change", prepareText);
+    window.removeEventListener("resize", clearBursts);
+    window.removeEventListener("scroll", clearBursts);
+    window.removeEventListener("blur", clearBursts);
+  };
+}
+
+
+    initTextBurst(document.querySelector("main"));
+// Click empty space to drop a sticker. Configure artwork in STICKERS below.
+(() => {
+  window.__stickersCleanup?.();
+  const area = document.createElement('button');
+  area.type = 'button';
+  area.className = 'stickers';
+  area.setAttribute('aria-label','Click to drop a sticker');
+  const layer = document.createElement('div');
+  layer.className = 'stickers-layer';
+  layer.setAttribute('aria-hidden','true');
+  const reset = document.createElement('button');
+  reset.type = 'button';
+  reset.className = 'stickers-reset';
+  reset.textContent = 'Clear';
+  reset.hidden = true;
+  document.body.append(layer,area,reset);
+  // Add artwork filenames and optional sizes here. Size is the longest visible edge.
+  const STICKERS = [
+    {file:'the-boy-who-cried-wolf.webp',size:220},
+    {file:'rocking-horse.webp',size:240},
+    {file:'forest-dwellers.webp',size:260},
+    {file:'the-deer-and-the-vine.webp',size:220},
+    {file:'lupus-constellation.webp',size:200},
+  ];
+  const stickers = [];
+  const exits = new Set();
+  const designs = [];
+  const rotation = [];
+  let previousDesign = null;
+  const nextDesign = () => {
+    if(!rotation.length){
+      rotation.push(...designs);
+      for(let i=rotation.length-1;i>0;i--){
+        const j=Math.floor(Math.random()*(i+1));
+        [rotation[i],rotation[j]]=[rotation[j],rotation[i]];
+      }
+      const last=rotation.length-1;
+      if(last>0&&rotation[last]===previousDesign){
+        const j=Math.floor(Math.random()*last);
+        [rotation[last],rotation[j]]=[rotation[j],rotation[last]];
+      }
+    }
+    previousDesign=rotation.pop();
+    return previousDesign;
+  };
+  // Load and sample the artwork only after the first valid drop request.
+  let artworkReady;
+  const loadArtwork=()=>artworkReady ||= Promise.all(STICKERS.map(config=>new Promise(resolve=>{
+    const image=new Image();
+    image.onload=()=>{
+      try {
+        const sampleScale=400/Math.max(image.naturalWidth,image.naturalHeight);
+        const sampleW=Math.max(1,Math.round(image.naturalWidth*sampleScale));
+        const sampleH=Math.max(1,Math.round(image.naturalHeight*sampleScale));
+        const canvas=document.createElement('canvas');
+        canvas.width=sampleW;canvas.height=sampleH;
+        const context=canvas.getContext('2d',{willReadFrequently:true});
+        context.drawImage(image,0,0,sampleW,sampleH);
+        const pixels=context.getImageData(0,0,sampleW,sampleH).data;
+        let left=sampleW,top=sampleH,right=-1,bottom=-1;
+        for(let y=0;y<sampleH;y++)for(let x=0;x<sampleW;x++){
+          if(pixels[(y*sampleW+x)*4+3]>8){left=Math.min(left,x);right=Math.max(right,x);top=Math.min(top,y);bottom=Math.max(bottom,y);}
+        }
+        if(right<0)return;
+        designs.push({image,sampleW,sampleH,x:left,y:top,w:right-left+1,h:bottom-top+1,size:config.size});
+      } catch(error) { console.warn('Sticker could not be prepared:',config.file,error); }
+      finally { resolve(); }
+    };
+    image.onerror=()=>{console.warn('Sticker could not be loaded:',config.file);resolve();};
+    image.src='/assets/stickers/'+encodeURIComponent(config.file);
+  })));
+  // Trace the visible artwork, excluding any transparent margins.
+  const cross=(a,b,c)=>(b.x-a.x)*(c.y-a.y)-(b.y-a.y)*(c.x-a.x);
+  const outline=design=>{
+    const canvas=document.createElement('canvas');canvas.width=design.sampleW;canvas.height=design.sampleH;
+    const context=canvas.getContext('2d',{willReadFrequently:true});
+    context.drawImage(design.image,0,0,design.sampleW,design.sampleH);
+    const pixels=context.getImageData(design.x,design.y,design.w,design.h).data,points=[];
+    for(let y=0;y<design.h;y++){
+      let left=-1,right=-1;
+      for(let x=0;x<design.w;x++)if(pixels[(y*design.w+x)*4+3]>80){if(left<0)left=x;right=x;}
+      if(left>=0)points.push({x:left,y},{x:right,y});
+    }
+    points.sort((a,b)=>a.x-b.x||a.y-b.y);
+    const half=points=>{const hull=[];for(const p of points){while(hull.length>1&&cross(hull[hull.length-2],hull[hull.length-1],p)<=0)hull.pop();hull.push(p);}hull.pop();return hull;};
+    return half(points).concat(half([...points].reverse()));
+  };
+  const vertices=s=>{const r=s.angle*Math.PI/180,c=Math.cos(r),v=Math.sin(r);return s.shape.map(p=>({x:s.x+p.x*c-p.y*v,y:s.y+p.x*v+p.y*c}));};
+  let width = 520, height = innerHeight, active = false;
+  let frame, layoutFrame, lastTime = 0, quietFrames = 0;
+  const renderSticker = s => {
+    s.element.style.transform = `translate(${s.x-s.rx}px,${s.y-s.ry}px) rotate(${s.angle}deg)`;
+  };
+  const render = () => stickers.forEach(renderSticker);
+  const clamp = s => {
+    const points=vertices(s),left=Math.min(...points.map(p=>p.x)),right=Math.max(...points.map(p=>p.x)),top=Math.min(...points.map(p=>p.y)),bottom=Math.max(...points.map(p=>p.y));
+    if(left<0){s.x-=left;s.vx=Math.abs(s.vx)*.15;}
+    if(right>width){s.x-=right-width;s.vx=-Math.abs(s.vx)*.15;}
+    if(bottom>height){s.y-=bottom-height;s.vy=Math.min(0,-s.vy*.08);s.vx*=.88;}
+    if(top<0){s.y-=top;s.vy=Math.max(0,s.vy);}
+  };
+  const step = dt => {
+    stickers.forEach(s => {s.vy+=1150*dt;s.vx*=.998;s.x+=s.vx*dt;s.y+=s.vy*dt;clamp(s);});
+    // Polygon separation uses the visible silhouette, not the sprite rectangle.
+    for(let iteration=0;iteration<8;iteration++){
+      for(let i=0;i<stickers.length;i++){
+        const a=stickers[i];
+        for(let j=i+1;j<stickers.length;j++){
+          const b=stickers[j], dx=b.x-a.x, dy=b.y-a.y;
+          if(Math.abs(dx)>a.rx+a.ry+b.rx+b.ry||Math.abs(dy)>a.rx+a.ry+b.rx+b.ry)continue;
+          const av=vertices(a),bv=vertices(b);
+          let overlap=Infinity,ux=0,uy=0,separate=false;
+          for(const polygon of [av,bv]){
+            for(let k=0;k<polygon.length;k++){
+              const p=polygon[k],q=polygon[(k+1)%polygon.length];
+              const length=Math.hypot(q.x-p.x,q.y-p.y)||1;
+              const nx=-(q.y-p.y)/length,ny=(q.x-p.x)/length;
+              let amin=Infinity,amax=-Infinity,bmin=Infinity,bmax=-Infinity;
+              for(const v of av){const d=v.x*nx+v.y*ny;amin=Math.min(amin,d);amax=Math.max(amax,d);}
+              for(const v of bv){const d=v.x*nx+v.y*ny;bmin=Math.min(bmin,d);bmax=Math.max(bmax,d);}
+              const depth=Math.min(amax,bmax)-Math.max(amin,bmin);
+              if(depth<=0){separate=true;break;}
+              if(depth<overlap){overlap=depth;ux=nx;uy=ny;}
+            }
+            if(separate)break;
+          }
+          if(separate)continue;
+          if(dx*ux+dy*uy<0){ux=-ux;uy=-uy;}
+          const push=(overlap+.02)*.5;
+          a.x-=ux*push;a.y-=uy*push;b.x+=ux*push;b.y+=uy*push;
+          const approach=(b.vx-a.vx)*ux+(b.vy-a.vy)*uy;
+          if(approach<0){
+            const impulse=approach*.5;
+            a.vx+=impulse*ux;a.vy+=impulse*uy;b.vx-=impulse*ux;b.vy-=impulse*uy;
+          }
+          a.vx*=.97;b.vx*=.97;
+        }
+        clamp(a);
+      }
+    }
+  };
+  const tick = time => {
+    frame=null;
+    if(!active||document.hidden){lastTime=0;return;}
+    const dt=Math.min((time-(lastTime||time-16))/1000,.033);
+    lastTime=time;step(dt/2);step(dt/2);render();
+    quietFrames=stickers.some(s=>Math.abs(s.vx)+Math.abs(s.vy)>10)?0:quietFrames+1;
+    if(quietFrames<90)frame=requestAnimationFrame(tick);else lastTime=0;
+  };
+  const wake = () => {quietFrames=0;if(!frame&&stickers.length&&active)frame=requestAnimationFrame(tick);};
+  const layout = () => {
+    active=true;
+    area.hidden=layer.hidden=!active;
+    reset.hidden=!active||!stickers.length;
+    if(!active)return;
+    const top=0,bottom=innerHeight;
+    width=innerWidth;
+    height=innerHeight;
+    Object.assign(area.style,{left:'0px',top:`${top}px`,width:`${width}px`,height:`${Math.max(0,bottom-top)}px`});
+    Object.assign(layer.style,{width:`${width}px`,height:`${height}px`});
+    area.hidden=bottom-top<80;
+    stickers.forEach(clamp);render();wake();
+  };
+  const queueLayout=()=>{cancelAnimationFrame(layoutFrame);layoutFrame=requestAnimationFrame(layout);};
+  // Ignore hidden content and portions clipped by a scrolling container.
+  const visibleAtPoint=(element,x,y)=>{
+    for(let el=element;el;el=el.parentElement){
+      const style=getComputedStyle(el);
+      if(style.visibility==='hidden'||style.display==='none'||Number(style.opacity)===0)return false;
+      const rect=el.getBoundingClientRect();
+      if(/auto|scroll|hidden|clip/.test(style.overflowX)&&(x<rect.left||x>=rect.right))return false;
+      if(/auto|scroll|hidden|clip/.test(style.overflowY)&&(y<rect.top||y>=rect.bottom))return false;
+    }
+    return true;
+  };
+  const addSticker = async event=>{
+    if(!active||area.hidden||stickers.length>=240)return;
+    if(event.target!==area&&event.target.closest('a,button,input,select,textarea,[role="button"],.project-caption,img,video,picture,canvas,figcaption,.project-info,.project-block-text,.bio-text,.about-recognition'))return;
+    const rect=area.getBoundingClientRect();
+    if(event.detail){
+      if(event.clientX<rect.left||event.clientX>rect.right||event.clientY<rect.top||event.clientY>rect.bottom)return;
+      if(window.getSelection()?.type==='Range')return;
+      // Text blocks can span empty space: exclude their actual text rectangles.
+      const page=document.body;
+      if(page){
+        if([...page.querySelectorAll('img,video,canvas,figcaption')].some(el=>{const r=el.getBoundingClientRect();return event.clientX>=r.left&&event.clientX<=r.right&&event.clientY>=r.top&&event.clientY<=r.bottom&&visibleAtPoint(el,event.clientX,event.clientY);} ))return;
+        const walker=document.createTreeWalker(page,NodeFilter.SHOW_TEXT);
+        const range=document.createRange();
+        while(walker.nextNode()){
+          if(!walker.currentNode.textContent.trim())continue;
+          if(!visibleAtPoint(walker.currentNode.parentElement,event.clientX,event.clientY))continue;
+          range.selectNodeContents(walker.currentNode);
+          if(Array.from(range.getClientRects()).some(r=>event.clientX>=r.left&&event.clientX<=r.right&&event.clientY>=r.top&&event.clientY<=r.bottom))return;
+        }
+      }
+    }
+    const pageUrl=location.href;
+    const x=event.detail?event.clientX:rect.left+rect.width/2;
+    const y=event.detail?event.clientY:rect.top+rect.height/3;
+    await loadArtwork();
+    if(!layer.isConnected||!active||area.hidden||pageUrl!==location.href||!designs.length||stickers.length>=240)return;
+    const reduced=document.documentElement.classList.contains('motion-off')||matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const element=document.createElement('span');
+    element.className='stickers-tag';
+    const design=nextDesign();
+    const scale=design.size/Math.max(design.w,design.h);
+    const rx=design.w*scale/2,ry=design.h*scale/2;
+    design.outline ||= outline(design);
+    const shape=design.outline.map(p=>({x:p.x*scale-rx,y:p.y*scale-ry}));
+    Object.assign(element.style,{width:`${rx*2}px`,height:`${ry*2}px`,backgroundImage:`url("${design.image.src}")`,backgroundSize:`${design.sampleW*scale}px ${design.sampleH*scale}px`,backgroundPosition:`-${design.x*scale}px -${design.y*scale}px`});
+    const sticker={element,rx,ry,shape,x,y:reduced?height-ry:y,vx:(Math.random()-.5)*100,vy:0,angle:(Math.random()-.5)*18};
+    renderSticker(sticker);
+    layer.appendChild(element);
+    stickers.push(sticker);
+    queueLayout();
+    if(reduced){for(let i=0;i<180;i++)step(1/60);stickers.forEach(s=>{s.vx=s.vy=0;});render();}else wake();
+  };
+  document.addEventListener('click',addSticker);
+  reset.addEventListener('click',()=>{
+    cancelAnimationFrame(frame);frame=null;lastTime=0;
+    const reduced=document.documentElement.classList.contains('motion-off')||matchMedia('(prefers-reduced-motion: reduce)').matches;
+    stickers.splice(0).forEach(s=>{
+      if(reduced){s.element.remove();return;}
+      const animation=s.element.animate([
+        {transform:s.element.style.transform},
+        {transform:`translate(${s.x-s.rx}px,${height+200}px) rotate(${s.angle+25}deg)`},
+      ],{duration:900,delay:Math.random()*100,easing:'cubic-bezier(.7,0,.84,0)',fill:'forwards'});
+      exits.add(animation);
+      animation.finished.catch(()=>{}).finally(()=>{exits.delete(animation);s.element.remove();});
+    });
+    reset.hidden=true;
+  });
+  const observer=new MutationObserver(queueLayout);
+  observer.observe(document.body,{attributes:true,attributeFilter:['class']});
+  window.addEventListener('resize',queueLayout);
+  document.addEventListener('visibilitychange',wake);
+  document.fonts?.ready.then(queueLayout);
+  queueLayout();
+  window.__stickersCleanup=()=>{
+    document.removeEventListener('click',addSticker);
+    observer.disconnect();window.removeEventListener('resize',queueLayout);document.removeEventListener('visibilitychange',wake);
+    cancelAnimationFrame(frame);cancelAnimationFrame(layoutFrame);
+    exits.forEach(animation=>animation.cancel());
+    area.remove();layer.remove();reset.remove();delete window.__stickersCleanup;
+  };
+})();
+  </script>
+</body>
+</html>
